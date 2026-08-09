@@ -76,7 +76,7 @@ with st.sidebar:
     
     st.divider()
     st.subheader("Protección 1 (Aguas abajo)")
-    p1 = st.selectbox("Modelo 1:", opciones=modelos, index=0, key="p1")
+    p1 = st.selectbox("Modelo 1:", options=modelos, index=0, key="p1")
     c1 = st.color_picker("Color 1:", "#D32F2F", key="c1")
     
     st.divider()
