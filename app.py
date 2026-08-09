@@ -81,12 +81,12 @@ with st.sidebar:
     
     st.divider()
     st.subheader("Protección 2 (Intermedia)")
-    p2 = st.selectbox("Modelo 2:", opciones=modelos, index=min(1, len(modelos)-1), key="p2")
+    p2 = st.selectbox("Modelo 2:", options=modelos, index=min(1, len(modelos)-1), key="p2")
     c2 = st.color_picker("Color 2:", "#1976D2", key="c2")
     
     st.divider()
     st.subheader("Protección 3 (Aguas arriba)")
-    p3 = st.selectbox("Modelo 3:", opciones=modelos, index=min(2, len(modelos)-1), key="p3")
+    p3 = st.selectbox("Modelo 3:", options=modelos, index=min(2, len(modelos)-1), key="p3")
     c3 = st.color_picker("Color 3:", "#388E3C", key="c3")
 
 # -----------------------------------------------------------------------------
